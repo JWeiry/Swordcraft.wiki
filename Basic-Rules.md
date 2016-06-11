@@ -4,3 +4,4 @@ the siege rules and the Sagas geo-political game rules are set out in separate m
 must also be familiar with these rules in order to take part in Swordcraft.
 
 [[Section 1: Players and Characters|Basic-Rules-Section-1:-Players-and-Characters]]
+[[Section 2: Safety and Fair Play|Basic-Rules-Section-2:-Safety-and-Fair-Play]]
