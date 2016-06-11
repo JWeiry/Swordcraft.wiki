@@ -1,3 +1,4 @@
+#Basic Rules Section 1: Players and Characters#
 ##1.1##
 Swordcraft takes place in a medieval (pre-1600) fantasy world of powerful magic, perilous adventure and epic battle. In playing Swordcraft, we strive to create an immersive environment where seeing is believing.
 
