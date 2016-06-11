@@ -24,6 +24,7 @@ A player can push their shield or weapon against another player’s shield or we
 > #####Amendment 2014-03-26: Multiple thrown missiles
 > It is expected that a player will only throw one throwing weapon per hand at a time. It can be assumed that this rule also applies to javelins. To do otherwise is considered unrealistic and contrary to rule 4.4 in regard to realism.
 > - Jeff Krins, 2014-03-26 ("See Rule 4.4. We consider that throwing multiple knives would be unlikely to result in realistic hits under this rule.")
+> 
 > #####Amendment 2014-09-08: Half-swording##
 > Holding the blade of your sword in your off-hand to assist a blow is permitted.
 > - Jeff Krins, 2014-09-08 ("Halfswording is fine")
