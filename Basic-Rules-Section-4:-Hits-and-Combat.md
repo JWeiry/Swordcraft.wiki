@@ -1,3 +1,4 @@
+#Basic Rules Section 4: Hits and Combat#
 ##4.1##
 All parts of the body are valid scoring zones other than head and neck, hands from points of wrists, and feet from points of ankles, and groin. Deliberate hits to non-scoring zones is considered bad sportsmanship. See figure diagram in armour section below for valid scoring zones.
 
