@@ -3,7 +3,7 @@ This document has collected and logically arranged the most up to date rules ava
 In seeking to provide the most current rulings, this document may appear to contradict the rules as written in older official documents. Sources of all rules are provided so they can be checked against official Swordcraft documents. Please check with a Swordcraft official if you need any further clarification
 
 #Contributors and Recognition#
-
+- Ivan Nevill
 
 #Rules#
 - [[Basic Rules|Basic-Rules]]
