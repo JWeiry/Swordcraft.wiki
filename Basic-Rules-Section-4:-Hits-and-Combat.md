@@ -21,5 +21,9 @@ It is up to the struck player to judge whether they have received a good hit and
 A player cannot grab another player’s weapon or shield or deliberately trap their weapon with a shield or their body. Weapons and shields can be momentarily hooked with a weapon.
 A player can push their shield or weapon against another player’s shield or weapon but not so as to injure or unbalance the other player.
 
-> #####Amendment 8/9/2014: Half-swording##
+> #####Amendment 2014-03-26: Multiple thrown missiles
+> It is expected that a player will only throw one throwing weapon per hand at a time. It can be assumed that this rule also applies to javelins. To do otherwise is considered unrealistic and contrary to rule 4.4 in regard to realism.
+> - Jeff Krins, 2014-03-26 ("See Rule 4.4. We consider that throwing multiple knives would be unlikely to result in realistic hits under this rule.")
+> #####Amendment 2014-09-08: Half-swording##
 > Holding the blade of your sword in your off-hand to assist a blow is permitted.
+> - Jeff Krins, 2014-09-08 ("Halfswording is fine")
