@@ -1,3 +1,4 @@
+#Basic Rules Section 2: Safety and Fair Play#
 ##2.1##
 Players: As a player you must at all times:
 - a) Comply with these rules;
