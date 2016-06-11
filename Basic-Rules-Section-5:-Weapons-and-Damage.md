@@ -1,3 +1,4 @@
+#Basic Rules Section 5: Weapons and Damage#
 ##5.1##
 Hits from weapons may be normal hits (1 HP damage), critical hits (3 HP damage) or autokills.
 
