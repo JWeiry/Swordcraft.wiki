@@ -35,11 +35,16 @@ Most commercially produced latex/foam LARP weapons in good condition are permitt
 > 7. While dueling, players are not engaging in Swordcraft, do so totally at their own risk and release Swordcraft Ltd, its officers and agents from all liability in relation to any loss or damage that may be caused;
 > 8. Players approaching a duel do so totally at their own risk and release Swordcraft Ltd, its officers and agents from all liability in relation to any loss or damage that may be caused.
 > 
-> #####Amendment 12/9/2015: Hard Hits#
+> #####Amendment 2015-09-12: Hard Hits#
 > If a player says that you hit them too hard then you are not to dispute it.
 > 
-> #####Amendment 27/5/2014: Throat slitting and other assassination methods#
+> #####Amendment 2014-05-27: Throat slitting and other assassination methods#
 > Throat slitting is disallowed generally as:
 > - a) the throat is not a valid hit zone, and:
 > - b) doing so means you come within arm’s reach of the other player (illegal under rule 2.3).
 > However, leeway exists for players to breach this rule with mutual on the spot consent of both parties during Quest events. This is intended to promote roleplaying and should be used maturely, safely and responsibly.
+>
+> #####Amendment 2016-06-09: Team Killing
+> Deliberately attacking or killing members of your own army (without their consent) is unsporting behaviour (rule 1.2 fair play), takes away the victim's enjoyment of the game, and is now banned.
+> Players who engage in this behaviour will be red carded.
+> - [Swordcraft Facebook Page](https://www.facebook.com/permalink.php?story_fbid=1079867662058861&id=162793363766300)
