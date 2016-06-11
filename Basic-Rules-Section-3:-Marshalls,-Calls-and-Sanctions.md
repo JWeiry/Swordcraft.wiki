@@ -1,3 +1,4 @@
+#Basic Rules Section 3: Marshalls, Calls and Sanctions#
 ##3.1##
 Marshalls: The role of Swordcraft Marshalls is to:
 - a) Manage the game or scenario;
